@@ -98,6 +98,7 @@
   .authors { font-size: 13px; }
   .authors strong { color: var(--accent-dark); font-weight: 600; }
   .periodical { margin-top: 3px; color: #626b75; font-size: 12px; }
+  .pub-description { margin-top: 5px; color: #626b75; font-size: 12px; line-height: 1.6; }
   .doi-line { margin-top: 4px; color: #858c94; font-size: 10.5px; }
   .doi-line > span:first-child { font-weight: 600; }
   .doi-line a { color: var(--accent); }
@@ -246,8 +247,18 @@
 
           <div class="news-row">
             <time>2026</time>
+            <p>Our work on composing two everyday objects into tangible user interfaces in mixed reality was accepted to ACM CHI 2027.</p>
+          </div>
 
-            <p>Our systematic review of spatial user interfaces in mixed reality was accepted to IEEE ISMAR 2026 and will appear in IEEE TVCG.</p>
+          <div class="news-row">
+            <time>2026</time>
+            <p>Our everyday-object interface design space was accepted for publication in the <em>International Journal of Human-Computer Studies (IJHCS)</em>.</p>
+          </div>
+
+          <div class="news-row">
+            <time>2026</time>
+
+            <p>Our systematic review of spatial user interfaces in mixed reality was accepted to IEEE ISMAR 2026 and published in IEEE TVCG.</p>
           </div>
 
           <div class="news-row">
@@ -296,10 +307,48 @@
 
       <section class="content-section" id="publications">
         <div class="section-heading">
-          <h2><a href="#publications">PUBLICATIONS</a></h2><span class="section-note">12 publications · newest first</span>
+          <h2><a href="#publications">PUBLICATIONS</a></h2><span class="section-note">14 publications · newest first</span>
         </div>
 
         <ol class="publication-list">
+          <li class="publication-item">
+            <div class="pub-visual">
+              <span class="venue-badge">CHI · 2027</span>
+              <div class="paper-preview has-media" aria-label="Animated preview for Objects in Relation">
+                <img src="media/objects-relation-cover.webp" alt="" loading="lazy">
+              </div>
+            </div>
+            <div class="pub-content">
+              <h3>Objects in Relation: A Design Space for Composing Two Everyday Objects into Tangible User Interfaces in Mixed Reality</h3>
+              <p class="authors"><strong>Xiaozhan Liang</strong>, Yong Hu, Zixuan Mei, Chenyue Zheng, Xinyi Lei, and Xukun Shen</p>
+              <p class="periodical"><em>Accepted to ACM CHI 2027 · First author</em></p>
+              <p class="pub-description">Develops a design space for composing everyday object pairs into tangible user interfaces in MR through inter-object relationships.</p>
+              <p class="doi-line"><span>DOI:</span> <span class="doi-status">forthcoming</span></p>
+              <div class="pub-actions" aria-label="Links for Objects in Relation">
+                <span class="disabled-link paper-forthcoming">Paper forthcoming</span><span class="disabled-link">Video forthcoming</span>
+              </div><span class="pub-year">2026</span>
+            </div>
+          </li>
+
+          <li class="publication-item">
+            <div class="pub-visual">
+              <span class="venue-badge">IJHCS · 2026</span>
+              <div class="paper-preview has-media" aria-label="Animated preview for Beyond the Object">
+                <img src="media/beyond-object-cover.webp" alt="" loading="lazy">
+              </div>
+            </div>
+            <div class="pub-content">
+              <h3>Beyond the Object: A Design Space of Everyday-Object Interface Driven by User Intentions and Object Attributes in MR</h3>
+              <p class="authors"><strong>Xiaozhan Liang</strong>, Yong Hu, Yu Wang, Yahan Cao, Chenyue Zheng, Xi Ren, and Xukun Shen</p>
+              <p class="periodical"><em>Accepted for publication in International Journal of Human-Computer Studies (IJHCS) · First author</em></p>
+              <p class="pub-description">Establishes a design space for transforming everyday objects into MR interfaces by integrating user intentions and object attributes.</p>
+              <p class="doi-line"><span>DOI:</span> <span class="doi-status">forthcoming</span></p>
+              <div class="pub-actions" aria-label="Links for Beyond the Object">
+                <a href="https://doi.org/10.2139/ssrn.5991924" target="_blank" rel="noreferrer">Preprint</a><span class="disabled-link">Video forthcoming</span>
+              </div><span class="pub-year">2026</span>
+            </div>
+          </li>
+
           <li class="publication-item">
             <div class="pub-visual">
               <span class="venue-badge">ISMAR · TVCG · 2026</span>
@@ -314,12 +363,12 @@
 
               <p class="authors"><strong>Xiaozhan Liang</strong>, Yong Hu, Chenyue Zheng, Yu Wang, Zixuan Mei, Diwen Liu</p>
 
-              <p class="periodical"><em>Accepted to IEEE ISMAR 2026 · To appear in IEEE Transactions on Visualization and Computer Graphics · First author</em></p>
+              <p class="periodical"><em>Accepted to IEEE ISMAR 2026 · Published in IEEE Transactions on Visualization and Computer Graphics · First author</em></p>
 
-              <p class="doi-line"><span>DOI:</span> <span class="doi-status">forthcoming</span></p>
+              <p class="doi-line"><span>DOI:</span> <a href="https://doi.org/10.1109/TVCG.2026.3747509" target="_blank" rel="noreferrer">10.1109/TVCG.2026.3747509</a></p>
 
               <div class="pub-actions" aria-label="Links for Designing Spatial User Interfaces in Mixed Reality: A Systematic Literature Review">
-                <a href="https://www.ieeeismar.net/2026/papers/" target="_blank" rel="noreferrer">Paper</a><a href="https://spatialuserinterface.github.io/" target="_blank" rel="noreferrer">Project</a><a href="media/spatial-interface-demo.mp4" target="_blank" rel="noreferrer">Video</a>
+                <a href="https://doi.org/10.1109/TVCG.2026.3747509" target="_blank" rel="noreferrer">Paper</a><a href="https://spatialuserinterface.github.io/" target="_blank" rel="noreferrer">Project</a><a href="media/spatial-interface-demo.mp4" target="_blank" rel="noreferrer">Video</a>
               </div><span class="pub-year">2026</span>
             </div>
           </li>
@@ -752,6 +801,7 @@
       publicationNote: text('#publications .section-note').textContent,
       paperTitles: all('.pub-content h3').map((node) => node.textContent),
       paperNotes: all('.periodical em').map((node) => node.textContent),
+      paperDescriptions: all('.pub-description').map((node) => node.textContent),
       doiStatuses: all('.doi-status').map((node) => node.textContent),
       actions: actionNodes.map((node) => node.textContent),
       educationTitle: text('#experience > h2 a').textContent,
@@ -779,14 +829,15 @@
       ],
       tags: ['增强现实', '混合现实', '以用户为中心的设计', '交互设计'],
       newsTitle: '最新动态',
-      news: ['关于混合现实空间用户界面的系统性文献综述获 IEEE ISMAR 2026 录用，并收录于 IEEE TVCG。', '关于将日常物体转化为智能界面的研究获 CHI 2025 录用。', '面向大尺寸平板增强现实的双拇指三维交互框架发表于 <em>International Journal of Human–Computer Interaction</em>。'],
+      news: ['关于将两个日常物体组合为混合现实实体用户界面的研究获 ACM CHI 2027 录用。', '关于日常物体界面设计空间的研究获 <em>International Journal of Human-Computer Studies</em>（IJHCS）录用。', '关于混合现实空间用户界面的系统性文献综述获 IEEE ISMAR 2026 录用，并发表于 IEEE TVCG。', '关于将日常物体转化为智能界面的研究获 CHI 2025 录用。', '面向大尺寸平板增强现实的双拇指三维交互框架发表于 <em>International Journal of Human–Computer Interaction</em>。'],
       researchTitle: '研究方向',
       interestTitles: ['增强现实与混合现实', '以用户为中心的设计', '交互设计'],
       interests: ['我探索数字内容如何有意义地融入物理环境，重点关注空间交互、具身体验与情境感知界面。', '我通过迭代式设计流程与实证用户研究理解人们的目标、行为和挑战，使技术真正回应人的需求。', '我设计并研究新型交互技术，使复杂系统在新兴设备与环境中更加直观、富有表现力且易于使用。'],
-      publicationTitle: '论文发表', publicationNote: '共 12 篇 · 按时间倒序',
-      paperTitles: ['混合现实中的空间用户界面设计：系统性文献综述', '赋予角色生命力：通过将原创角色构建为生成式人工智能智能体，提升叙事作品中原创角色的可信度', '基于物理与语义驱动的混合现实日常物体智能界面转化', '面向大尺寸平板增强现实的双拇指三维交互框架设计与评估', '数字生存时代非物质文化遗产展示与传播的创新生态框架', '物之语：从珍妮特·卡迪夫的作品看沉浸式艺术中的物体叙事机制', '情感共鸣与技术融合：以人为本的多模态交互体验设计新探', '白骨精重生：生成式人工智能驱动的扩展现实角色扮演游戏设计', 'Magic Ball：面向混合现实多维信息展示与交互的地球仪系统', '提升移动增强现实交互体验：基于用户心智模型构建的设计框架', '“踏上旅程 · 拥抱宇宙”：基于混合现实球形实体用户界面的天文教育交互系统', '混合现实分布式协作引导系统的情感化设计与用户研究'],
-      paperNotes: ['获 IEEE ISMAR 2026 录用 · 收录于 IEEE Transactions on Visualization and Computer Graphics · 第一作者', 'DRS 2026 · 英国爱丁堡 · 第一作者', 'CHI Extended Abstracts 2025 · 日本横滨 · CCF-A · 第一作者', 'International Journal of Human–Computer Interaction · 第一作者', 'Cumulus Conference 2025 · 法国南特 · 第一作者', '《世界美术》· 2025 年第 4 期 · 中文期刊论文', '《世界美术》· 2024 年第 1 期 · 中文期刊论文', 'SIGGRAPH Asia 2024 Posters · 日本东京 · CCF-A · 第一作者', 'CHI Extended Abstracts 2024 · 美国夏威夷檀香山 · CCF-A', 'HCI International 2024 – Late Breaking Papers · 美国华盛顿特区 · EI 收录 · 第一作者', 'SIGGRAPH Asia 2023 XR · 澳大利亚悉尼 · CCF-A · 第一作者', 'Chinese CHI 2022 · 中国广州 · 第一作者'],
-      doiStatuses: ['即将公布', '暂无'],
+      publicationTitle: '论文发表', publicationNote: '共 14 篇 · 按时间倒序',
+      paperTitles: ['物体关系：混合现实中将两个日常物体组合为实体用户界面的设计空间', '超越物体：混合现实中由用户意图与物体属性驱动的日常物体界面设计空间', '混合现实中的空间用户界面设计：系统性文献综述', '赋予角色生命力：通过将原创角色构建为生成式人工智能智能体，提升叙事作品中原创角色的可信度', '基于物理与语义驱动的混合现实日常物体智能界面转化', '面向大尺寸平板增强现实的双拇指三维交互框架设计与评估', '数字生存时代非物质文化遗产展示与传播的创新生态框架', '物之语：从珍妮特·卡迪夫的作品看沉浸式艺术中的物体叙事机制', '情感共鸣与技术融合：以人为本的多模态交互体验设计新探', '白骨精重生：生成式人工智能驱动的扩展现实角色扮演游戏设计', 'Magic Ball：面向混合现实多维信息展示与交互的地球仪系统', '提升移动增强现实交互体验：基于用户心智模型构建的设计框架', '“踏上旅程 · 拥抱宇宙”：基于混合现实球形实体用户界面的天文教育交互系统', '混合现实分布式协作引导系统的情感化设计与用户研究'],
+      paperNotes: ['获 ACM CHI 2027 录用 · 第一作者', '获 International Journal of Human-Computer Studies (IJHCS) 录用 · 第一作者', '获 IEEE ISMAR 2026 录用 · 收录于 IEEE Transactions on Visualization and Computer Graphics · 第一作者', 'DRS 2026 · 英国爱丁堡 · 第一作者', 'CHI Extended Abstracts 2025 · 日本横滨 · CCF-A · 第一作者', 'International Journal of Human–Computer Interaction · 第一作者', 'Cumulus Conference 2025 · 法国南特 · 第一作者', '《世界美术》· 2025 年第 4 期 · 中文期刊论文', '《世界美术》· 2024 年第 1 期 · 中文期刊论文', 'SIGGRAPH Asia 2024 Posters · 日本东京 · CCF-A · 第一作者', 'CHI Extended Abstracts 2024 · 美国夏威夷檀香山 · CCF-A', 'HCI International 2024 – Late Breaking Papers · 美国华盛顿特区 · EI 收录 · 第一作者', 'SIGGRAPH Asia 2023 XR · 澳大利亚悉尼 · CCF-A · 第一作者', 'Chinese CHI 2022 · 中国广州 · 第一作者'],
+      paperDescriptions: ['基于物体间关系构建混合现实设计空间，探索如何将成对的日常物体组合为实体用户界面。', '融合用户意图与物体属性，建立将日常物体转化为混合现实界面的设计空间。'],
+      doiStatuses: ['即将公布', '即将公布', '暂无'],
       educationTitle: '教育经历', educationTimes: ['至今', '已完成'], educationHeadings: ['设计学博士研究生', '本科阶段'], educationLines: ['新媒体艺术与设计学院 · 北京航空航天大学 · 中国北京', '北京航空航天大学 · 中国北京<br><small>北京市优秀毕业生</small><br><small>GPA 3.87/4.0（一级荣誉，排名前 0.01%）</small>'],
       awardsTitle: '荣誉与奖励', awardColumns: ['荣誉与奖励', '学术服务与学生工作'],
       honors: ['北京航空航天大学博士研究生卓越学术基金<br><small>资助金额：人民币 20,000 元</small>', '入选青年科技人才培育工程<br><small>中国科学技术协会</small>', '国家奖学金<br><small>中国学生最高级别国家奖学金</small>', '北京市“挑战杯”全国大学生课外学术科技作品竞赛金奖', '北京市优秀毕业论文（设计）', '北京航空航天大学沈元奖章<br><small>北京航空航天大学最高荣誉</small>', '北京航空航天大学五四奖章', '小米特等奖学金'],
@@ -819,15 +870,18 @@
       text('#publications .section-note').textContent = source.publicationNote;
       updateList('.pub-content h3', source.paperTitles);
       updateList('.periodical em', source.paperNotes);
+      updateList('.pub-description', source.paperDescriptions);
       updateList('.doi-status', source.doiStatuses);
       actionNodes.forEach((node, index) => {
         if (!isZh) {
           node.textContent = original.actions[index];
+        } else if (node.classList.contains('paper-forthcoming')) {
+          node.textContent = '论文即将公布';
         } else if (node.classList.contains('disabled-link')) {
           node.textContent = '视频待补充';
         } else {
           const href = node.getAttribute('href') || '';
-          node.textContent = href.endsWith('.mp4') ? '视频' : href.includes('spatialuserinterface') ? '项目主页' : href.includes('cumulusassociation') ? '会议页面' : href.includes('cnki.') ? 'CNKI' : '论文';
+          node.textContent = href.endsWith('.mp4') ? '视频' : href.includes('spatialuserinterface') ? '项目主页' : href.includes('cumulusassociation') ? '会议页面' : href.includes('cnki.') ? 'CNKI' : href.includes('ssrn.') ? '预印本' : '论文';
         }
       });
       text('#experience > h2 a').textContent = source.educationTitle;
